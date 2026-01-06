@@ -1,5 +1,3 @@
-# Airbnb-tableau-dashboard
-
 # Airbnb Rooms Dashboard
 
 ## Overview
