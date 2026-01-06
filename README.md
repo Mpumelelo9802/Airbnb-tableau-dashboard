@@ -12,4 +12,5 @@ This repository contains a **Tableau dashboard** analyzing Airbnb room listings.
 ---
 
 ## Project Structure
+<img width="1642" height="801" alt="image" src="https://github.com/user-attachments/assets/925ae8c2-a581-4e3b-860d-700d0e4b13df" />
 
