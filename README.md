@@ -1,5 +1,5 @@
 # Airbnb Rooms Dashboard
-
+Tableau dashboard showing availability of rooms per town and number of listings per room.
 ## Overview
 This repository contains a **Tableau dashboard** analyzing Airbnb room listings. It provides interactive visualizations to explore trends in:
 
